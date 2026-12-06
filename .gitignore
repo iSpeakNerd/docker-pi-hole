@@ -6,7 +6,7 @@ __pycache__
 .pipenv
 .eggs
 UNKNOWN.egg-info
-.env
+.env*
 ci-workspace
 .gh-workspace
 docker-compose.yml
