@@ -32,6 +32,16 @@ services:
       FTLCONF_dns_upstreams: |-
         1.1.1.2
         1.0.0.2
+      # Enable DHCP
+      FTLCONF_dhcp_active: 'true'
+      FTLCONF_dhcp_start: '192.168.0.100'
+      FTLCONF_dhcp_end: '192.168.0.255'
+      FTLCONF_dhcp_router: '192.168.0.1'
+      FTLCONF_dhcp_leaseTime: '2h'
+      FTLCONF_dhcp_ipv6: false
+      FTLCONF_dhcp_hosts: |-
+        8C:8C:AA:E2:30:5A,192.168.0.2,debian-server,2h
+        B0:0C:9D:A5:FF:3E,192.168.0.11,steamdeck,2h
     # Volumes store your data between container upgrades
     volumes:
       # For persisting Pi-hole's databases and common configuration file
